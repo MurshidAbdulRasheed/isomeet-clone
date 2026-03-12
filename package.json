@@ -1,0 +1,19 @@
+{
+  "name": "app",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://t:eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJvcmNoaWRzIiwic3ViIjoiQHBpZXJyZS9zdG9yYWdlIiwicmVwbyI6ImI5MjFhNTc3LTc5N2ItNGRjNi1hMDZiLTkzNzlkOWNlMDAxYyIsInNjb3BlcyI6WyJnaXQ6cmVhZCIsImdpdDp3cml0ZSJdLCJpYXQiOjE3NzMzMjgzMTUsImV4cCI6MTgwNDQzMjMxNX0.RUTputiMuZKId5L7yLd-PWR7DZfK9YPJNxh2J7Rdwy5oNFrtzdq-lngYwx8P35SSVJIy2oA8A3S9zf0eN-_KVw@orchids.code.storage/b921a577-797b-4dc6-a06b-9379d9ce001c.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "website-scraper": "^6.0.0"
+  }
+}
